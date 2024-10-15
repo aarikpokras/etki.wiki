@@ -1,1 +1,1 @@
-[Home](/)
+[Home](https://github.com/aarikpokras/etki/wiki/home)
