@@ -14,6 +14,7 @@ To create shapes with the above alias, use:
 ```py
 shp.shape(params)
 ```
+Replacing `shape` with the name of the shape and `params` with the parameters.
 ## `rect`
 Creates a rectangle.
 ```py
