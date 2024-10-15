@@ -9,5 +9,5 @@ The origin for this shape is the bottom-left.
 |`width`|Sets how wide the rect is|int|
 |`height`|Sets how tall the rect is|int|
 |`color`|Sets the color of the rect|str|Optional|
-|`fill`|Sets whether the color is the border color (False) or the fill color (True)|bool|Optional|
+|`fill`|Sets whether `color` is the border color (False) or the fill color (True)|bool|Optional|
 |`borderradius`|Sets the roundness of the corners of the rect. Also adds 0.1 units of padding|int|Optional
