@@ -4,3 +4,5 @@ Currently, the shapes include:
 * Circles
 * Rectangles
 * Rounded rectangles
+
+## Importing and usage
