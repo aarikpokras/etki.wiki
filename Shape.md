@@ -15,7 +15,7 @@ To create shapes with the above alias, use:
 shp.Shape(args)
 ```
 Replacing `Shape` with the name of the shape and `args` with the arguments.
-## `rect`
+## `Rect`
 Creates a rectangle.
 ```py
 class Rect(x, y, width, height, *, color='black', fill=True, borderradius=0)
@@ -30,7 +30,7 @@ The origin for this shape is the bottom-left.
 |`color`|Sets the color of the rect|str|Optional|
 |`fill`|Sets whether `color` is the border color (False) or the fill color (True)|bool|Optional|
 |`borderradius`|Sets the roundness of the corners of the rect. Also adds 0.1 units of padding|int|Optional
-## `circle`
+## `Circle`
 Creates a circle.
 ```py
 class Circle(x, y, radius, *, color='black', fill=True)
