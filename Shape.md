@@ -18,10 +18,10 @@ Replacing `shape` with the name of the shape and `params` with the parameters.
 ## `rect`
 Creates a rectangle.
 ```py
-def rect(x, y, width, height, color='black', fill=True, borderradius=0)
+class Rect(x, y, width, height, *, color='black', fill=True, borderradius=0)
 ```
 The origin for this shape is the bottom-left.
-|Parameter|Purpose|Type|Note|
+|Argument|Purpose|Type|Note|
 |--|--|--|--|
 |`x`|Sets how far from the left the rect is|int|
 |`y`|Sets how far from the bottom the rect is|int|
@@ -33,10 +33,10 @@ The origin for this shape is the bottom-left.
 ## `circle`
 Creates a circle.
 ```py
-def circle(x, y, radius, color='black', fill=True)
+class Circle(x, y, radius, *, color='black', fill=True)
 ```
 The origin of this shape is the center.
-|Parameter|Purpose|Type|Note|
+|Argument|Purpose|Type|Note|
 |--|--|--|--|
 |`x`|Sets how far from the left the circle is|int|
 |`y`|Sets how far from the bottom the circle is|int|
