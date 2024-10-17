@@ -23,11 +23,11 @@ class Rect(x, y, width, height, *, color='black', fill=True, borderradius=0)
 The origin for this shape is the bottom-left.
 |Argument|Purpose|Type|Note|
 |--|--|--|--|
-|`x`|Sets how far from the left the rect is|int|
-|`y`|Sets how far from the bottom the rect is|int|
-|`width`|Sets how wide the rect is|int|
-|`height`|Sets how tall the rect is|int|
-|`color`|Sets the color of the rect|str|Optional|
+|`x`|Sets how far from the left the Rect is|int|
+|`y`|Sets how far from the bottom the Rect is|int|
+|`width`|Sets how wide the Rect is|int|
+|`height`|Sets how tall the Rect is|int|
+|`color`|Sets the color of the Rect|str|Optional|
 |`fill`|Sets whether `color` is the border color (False) or the fill color (True)|bool|Optional|
 |`borderradius`|Sets the roundness of the corners of the rect. Also adds 0.1 units of padding|int|Optional
 ## `Circle`
@@ -38,8 +38,8 @@ class Circle(x, y, radius, *, color='black', fill=True)
 The origin of this shape is the center.
 |Argument|Purpose|Type|Note|
 |--|--|--|--|
-|`x`|Sets how far from the left the circle is|int|
-|`y`|Sets how far from the bottom the circle is|int|
-|`radius`|Sets how wide the circle is from the center|int|
-|`color`|Sets the color of the circle|str|Optional|
+|`x`|Sets how far from the left the Circle is|int|
+|`y`|Sets how far from the bottom the Circle is|int|
+|`radius`|Sets how wide the Circle is from the center|int|
+|`color`|Sets the color of the Circle|str|Optional|
 |`fill`|Sets whether `color` is the border color (False) or the fill color (True)|bool|Optional|
