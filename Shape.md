@@ -12,9 +12,9 @@ import etki.shp as shp
 ```
 To create shapes with the above alias, use:
 ```py
-shp.shape(params)
+shp.Shape(args)
 ```
-Replacing `shape` with the name of the shape and `params` with the parameters.
+Replacing `Shape` with the name of the shape and `args` with the arguments.
 ## `rect`
 Creates a rectangle.
 ```py
