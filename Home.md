@@ -1,1 +1,4 @@
-ETkI currently has two "modules": [Shape](https://github.com/aarikpokras/etki/wiki/shape) and [Text](https://github.com/aarikpokras/etki/wiki/text)
+## Modules
+[Shape](https://github.com/aarikpokras/etki/wiki/shape)<br />
+[Text](https://github.com/aarikpokras/etki/wiki/text)
+[Plot](https://github.com/aarikpokras/etki/wiki/plot)
