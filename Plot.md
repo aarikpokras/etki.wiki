@@ -16,3 +16,4 @@ class Line(x1, y1, x2, y2, *, color='black')
 |`y1`|The starting y-coordinate of the Line.|float|
 |`x2`|The ending x-coordinate of the Line|float|
 |`y2`|The ending y-coordinate of the Line|float|
+|`color`|The color of the Line|str|Optional|
