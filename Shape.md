@@ -5,14 +5,10 @@ Currently, the shapes include:
 * Rectangles
 * Rounded rectangles
 
-## Importing and usage
-The most convenient way to import shapes is to import it with a simple alias. With etki in your working directory, use:
+## Usage
+To create shapes, use:
 ```py
-import etki.shp as shp
-```
-To create shapes with the above alias, use:
-```py
-shp.Shape(args)
+Shape(args)
 ```
 Replacing `Shape` with the name of the shape and `args` with the arguments.
 ## `Rect`
