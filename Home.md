@@ -14,7 +14,7 @@ import etki.shp # For the circle
 import etki.txt # For the label
 ```
 
-### Importing all modules
+### Importing all modules (Likely to cause bugs)
 To import ETkI, with etki in your working directory, use:
 ```py
 from etki import *
