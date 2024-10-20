@@ -50,7 +50,7 @@ class etki.shp.Polygon(vertices)
 <!--Make sure to update when face color is implemented-->
 
 ### Vertices
-The vertices should be a [list](https://www.w3schools.com/python/python_lists.asp), the content of which should be [tuples](https://www.w3schools.com/python/python_tuples.asp) of points, e.g.
+The vertices should be a [list](https://www.w3schools.com/python/python_lists.asp), the contents of which should be [tuples](https://www.w3schools.com/python/python_tuples.asp) of points, e.g.
 ```py
 Polygon(
   [
