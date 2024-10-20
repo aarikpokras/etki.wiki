@@ -1,6 +1,13 @@
 ## Importing
-### Importing specific modules (recommended)
-To avoid bugs like two plot windows, you should import the specific modules that you will use.
+
+### Importing all modules (May cause some bugs)
+To import ETkI, with etki in your working directory, use:
+```py
+from etki import *
+```
+If it causes a bug, please make an [issue](https://github.com/aarikpokras/etki/issue/new).
+
+### Importing specific modules
 |Action|Module|
 |--|--|
 |Make a shape (rectangle, etc.)|`etki.shp`|
@@ -12,12 +19,6 @@ If I was drawing a circle and a text label, I would do the following:
 ```py
 import etki.shp # For the circle
 import etki.txt # For the label
-```
-
-### Importing all modules (Likely to cause bugs)
-To import ETkI, with etki in your working directory, use:
-```py
-from etki import *
 ```
 
 <!-- Add guide for how to use docs - class sig -->
