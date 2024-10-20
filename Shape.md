@@ -11,6 +11,7 @@ To create shapes, use:
 Shape(args)
 ```
 Replacing `Shape` with the name of the shape and `args` with the arguments.
+
 ## `Rect`
 Creates a rectangle.
 ```py
@@ -25,7 +26,8 @@ The origin for this shape is the bottom-left.
 |`height`|Sets how tall the Rect is|float|
 |`color`|Sets the color of the Rect|str|Optional|
 |`fill`|Sets whether `color` is the border color (False) or the fill color (True)|bool|Optional|
-|`borderradius`|Sets the roundness of the corners of the rect. Also adds 0.1 units of padding|float|Optional
+|`borderradius`|Sets the roundness of the corners of the rect. Also adds 0.1 units of padding|float|Optional|
+
 ## `Circle`
 Creates a circle.
 ```py
@@ -39,3 +41,25 @@ The origin of this shape is the center.
 |`radius`|Sets how wide the Circle is from the center|float|
 |`color`|Sets the color of the Circle|str|Optional|
 |`fill`|Sets whether `color` is the border color (False) or the fill color (True)|bool|Optional|
+
+## `Polygon`
+A path that creates a shape.
+```py
+class etki.shp.Polygon(vertices)
+```
+<!--Make sure to update when face color is implemented-->
+
+### Vertices
+The vertices should be a [list](https://www.w3schools.com/python/python_lists.asp), the content of which should be [tuples](https://www.w3schools.com/python/python_tuples.asp) of points, e.g.
+```py
+Polygon(
+  [
+    (1, 1),
+    (2, 1),
+    (2, 2),
+    (1, 2),
+    (1, 1)
+  ]
+)
+```
+The last point should close the shape, i.e. the last point should be the same as the first.
