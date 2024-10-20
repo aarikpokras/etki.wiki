@@ -1,16 +1,18 @@
 ## Importing
 
+**Important:** *To make a line, you must import the `etki.plot` module separately.*
+
 ### Importing all modules (May cause some bugs)
 To import ETkI, with etki in your working directory, use:
 ```py
 from etki import *
 ```
-If it causes a bug, please make an [issue](https://github.com/aarikpokras/etki/issue/new).
+If it causes a bug, please make an [issue](https://github.com/aarikpokras/etki/issues/new).
 
 ### Importing specific modules
 |Action|Module|
 |--|--|
-|Make a shape (rectangle, etc.)|`etki.shp`|
+|Make a shape (rectangle, path, etc.)|`etki.shp`|
 |Make a text label|`etki.txt`|
 |Make a line|`etki.plot`|
 
