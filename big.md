@@ -4,4 +4,4 @@ Big is the module used to create plots.
 ```py
 def etki.big.go()
 ```
-Shows the plot.
+Shows the plot. It must be used to see any of the shapes the user makes.
