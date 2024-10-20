@@ -2,7 +2,7 @@ The text module allows the user to create text labels.
 
 ## `Text`
 ```py
-class Text(content, x, y, *, color='black', size=12)
+class etki.txt.Text(content, x, y, *, color='black', size=12)
 ```
 The origin for this shape is the bottom-left.
 |Argument|Purpose|Type|Note|
