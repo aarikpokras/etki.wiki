@@ -14,7 +14,7 @@ Replacing `Shape` with the name of the shape and `args` with the arguments.
 ## `Rect`
 Creates a rectangle.
 ```py
-class Rect(x, y, width, height, *, color='black', fill=True, borderradius=0)
+class etki.shp.Rect(x, y, width, height, *, color='black', fill=True, borderradius=0)
 ```
 The origin for this shape is the bottom-left.
 |Argument|Purpose|Type|Note|
@@ -29,7 +29,7 @@ The origin for this shape is the bottom-left.
 ## `Circle`
 Creates a circle.
 ```py
-class Circle(x, y, radius, *, color='black', fill=True)
+class etki.shp.Circle(x, y, radius, *, color='black', fill=True)
 ```
 The origin of this shape is the center.
 |Argument|Purpose|Type|Note|
