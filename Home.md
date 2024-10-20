@@ -7,7 +7,7 @@ To avoid bugs like two plot windows, you should import the specific modules that
 |Make a text label|`etki.txt`|
 |Make a line|`etki.plot`|
 
-You must import these modules individually, e.g.:
+You must import these modules individually, e.g.:<br />
 If I was drawing a circle and a text label, I would do the following:
 ```py
 import etki.shp # For the circle
