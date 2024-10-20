@@ -2,7 +2,7 @@ The plot module allows the user to draw lines.
 
 ## `Line`
 ```py
-class Line(x1, y1, x2, y2, *, color='black')
+class etki.plot.Line(x1, y1, x2, y2, *, color='black')
 ```
 |Argument|Purpose|Type|Note|
 |--|--|--|--|
