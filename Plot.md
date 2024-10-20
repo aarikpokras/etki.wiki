@@ -1,11 +1,5 @@
 The plot module allows the user to draw lines.
 
-## Importing
-The most convenient way to import plot is to import it with a simple alias. With etki in your working directory, use:
-```py
-import etki.plot as plt
-```
-
 ## `Line`
 ```py
 class Line(x1, y1, x2, y2, *, color='black')
