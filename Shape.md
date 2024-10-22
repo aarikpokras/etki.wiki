@@ -45,9 +45,14 @@ The origin of this shape is the center.
 ## `Polygon`
 A path that creates a shape.
 ```py
-class etki.shp.Polygon(vertices)
+class etki.shp.Polygon(vertices, *, fillcolor='black', bordercolor='black')
 ```
-<!--Make sure to update when face color is implemented-->
+
+|Argument|Purpose|Type|Note|
+|--|--|--|--|
+|Vertices|See [vertices](#Vertices)|||
+|fillcolor|Sets the color of the inside of the Poylgon|str|Optional|
+|bordercolor|Sets the color of the border of the Polygon|str|Optional|
 
 ### Vertices
 The vertices should be a [list](https://www.w3schools.com/python/python_lists.asp), the contents of which should be [tuples](https://www.w3schools.com/python/python_tuples.asp) of points, e.g.
