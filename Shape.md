@@ -50,9 +50,9 @@ class etki.shp.Polygon(vertices, *, fillcolor='black', bordercolor='black')
 
 |Argument|Purpose|Type|Note|
 |--|--|--|--|
-|Vertices|See [vertices](#Vertices)|||
-|fillcolor|Sets the color of the inside of the Poylgon|str|Optional|
-|bordercolor|Sets the color of the border of the Polygon|str|Optional|
+|`vertices`|See [vertices](#Vertices)||list|
+|`fillcolor`|Sets the color of the inside of the Poylgon|str|Optional|
+|`bordercolor`|Sets the color of the border of the Polygon|str|Optional|
 
 ### Vertices
 The vertices should be a [list](https://www.w3schools.com/python/python_lists.asp), the contents of which should be [tuples](https://www.w3schools.com/python/python_tuples.asp) of points, e.g.
