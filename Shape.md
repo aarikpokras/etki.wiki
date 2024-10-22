@@ -50,7 +50,7 @@ class etki.shp.Polygon(vertices, *, fillcolor='black', bordercolor='black')
 
 |Argument|Purpose|Type|Note|
 |--|--|--|--|
-|`vertices`|See [vertices](#Vertices)||list|
+|`vertices`|See [vertices](#Vertices)|list|
 |`fillcolor`|Sets the color of the inside of the Poylgon|str|Optional|
 |`bordercolor`|Sets the color of the border of the Polygon|str|Optional|
 
