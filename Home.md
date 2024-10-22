@@ -7,7 +7,7 @@ To import ETkI, with etki in your working directory, use:
 ```py
 from etki import *
 ```
-If it causes a bug, please make an [issue](https://github.com/aarikpokras/etki/issues/new).
+If it causes a bug, please make an [issue](https://github.com/aarikpokras/etki/issues/new?assignees=aarikpokras&labels=bug&projects=&template=bug_report.yml&title=%5BBrief+description+of+bug%5D).
 
 ### Importing specific modules
 |Action|Module|
