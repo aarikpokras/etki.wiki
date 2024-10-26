@@ -1,3 +1,6 @@
+# Warning
+This documentation is **no longer maintained**. Please use [this link](https://etki.gitbook.io/) to see the maintained docs.
+
 ## Importing
 
 **Important:** *To make a line, you must import the `etki.plot` module separately.*
